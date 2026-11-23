@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "48fa52304e16edbbdcf489b7167b970c02e4053e5d4a2e9aac0726b257aa113b",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261120T171500735955_variantcalling_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "a2b9e669d33f63d35160542c6633861804497d4896e290dd9849bad89f130db0",
+    "prompt_sha256": "3c0302bd97a2473404d28411c00eaa461d95957e851d3eaebf41f98a83eaccc8",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "HelixCall"
+}
